@@ -1,0 +1,26 @@
+{
+  "name": "hourly-intake-output-chart",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Responsive Hourly Intake / Output Chart web app powered by React (Vite) and Firebase Firestore, ready for Vercel deployment.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/chart.test.js"
+  },
+  "dependencies": {
+    "firebase": "^11.9.1",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.1",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
